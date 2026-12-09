@@ -255,6 +255,134 @@ strong {
   margin: 0 0 6px;
 }
 
+/* ---------- Deletion page components ---------- */
+
+.center {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 14px;
+  background: var(--green);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(14, 124, 74, 0.3);
+  border-bottom: none;
+}
+
+.btn:hover,
+.btn:focus {
+  background: #0a5c37;
+  border-bottom: none;
+}
+
+.notice {
+  border-radius: 14px;
+  padding: 14px 18px;
+  margin: 16px 0 4px;
+}
+
+.notice.warning {
+  background: #fff1ec;
+  border-left: 5px solid #e24d1b;
+}
+
+.notice.warning strong {
+  color: #e24d1b;
+}
+
+.steps {
+  list-style: none;
+  counter-reset: step;
+  padding: 0;
+  margin: 8px 0 0;
+}
+
+.steps li {
+  counter-increment: step;
+  position: relative;
+  margin: 0 0 14px;
+  padding: 16px 18px 16px 70px;
+  background: var(--green-light);
+  border-radius: 16px;
+}
+
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 18px;
+  top: 16px;
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  background: var(--green);
+  color: #fff;
+  font-weight: 700;
+  line-height: 36px;
+  text-align: center;
+}
+
+.step-title {
+  display: block;
+  margin-bottom: 2px;
+  color: var(--navy);
+  font-weight: 700;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+th,
+td {
+  padding: 12px 14px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--divider);
+}
+
+th {
+  background: var(--navy);
+  color: #fff;
+  font-size: 14px;
+}
+
+th:first-child {
+  border-radius: 12px 0 0 0;
+}
+
+th:last-child {
+  border-radius: 0 12px 0 0;
+}
+
+.tag {
+  display: inline-block;
+  padding: 3px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.tag-delete {
+  background: var(--green-light);
+  color: var(--green);
+}
+
+.tag-keep {
+  background: #e8eefb;
+  color: var(--navy);
+}
+
 /* ---------- Small screens ---------- */
 
 @media (max-width: 600px) {
